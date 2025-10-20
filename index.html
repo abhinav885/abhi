@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Portfolio website showcasing projects, experience, and skills." />
+  <meta property="og:title" content="Your Name — Portfolio" />
+  <meta property="og:description" content="A modern portfolio with stunning UI and smooth interactions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/profile.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated gradient mesh background -->
+  <div class="bg">
+    <div class="bg-blur bg-1"></div>
+    <div class="bg-blur bg-2"></div>
+    <div class="bg-blur bg-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <header class="header" id="top">
+    <div class="container nav-wrapper">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">Your Name</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="section hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-animate>
+          <p class="eyebrow">Available for opportunities</p>
+          <h1 class="headline">Hi, I'm <span class="grad">Your Name</span>.</h1>
+          <p class="subhead">Software Engineer • Web Developer • Problem Solver</p>
+          <p class="lede">I design and build refined digital products with performance, accessibility, and delightful details.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="assets/resume/resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+            <a class="btn btn-ghost" href="#projects">View Projects</a>
+          </div>
+          <div class="socials">
+            <a class="social" href="https://github.com/yourusername" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.38-1.33-1.74-1.33-1.74-1.09-.74.08-.73.08-.73 1.2.08 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.48.99.11-.78.42-1.3.76-1.6-2.67-.31-5.48-1.34-5.48-5.98 0-1.32.47-2.39 1.24-3.23-.12-.3-.54-1.57.12-3.27 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.7.24 2.97.12 3.27.77.84 1.24 1.91 1.24 3.23 0 4.65-2.81 5.67-5.49 5.98.43.37.81 1.1.81 2.22v3.29c0 .32.21.69.83.57A12 12 0 0 0 12 .5z"/></svg>
+            </a>
+            <a class="social" href="https://www.linkedin.com/in/yourusername" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8h4V24h-4V8zm7.5 0h3.84v2.18h.06c.53-1 1.84-2.18 3.79-2.18C19.88 8 22 10 22 14v10h-4v-8.62c0-2.06-.04-4.7-2.86-4.7-2.86 0-3.3 2.23-3.3 4.54V24H8V8z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual" data-animate>
+          <div class="avatar-wrap" data-tilt>
+            <img id="profile-photo" src="assets/images/profile.png" alt="Your Name portrait" onerror="this.onerror=null;this.src='assets/images/profile-placeholder.svg'" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" data-animate>
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="card large">
+          <p>
+            I'm a developer focused on crafting polished, accessible, and performant experiences.
+            I enjoy working across the stack, with a penchant for clean architectures and elegant UI.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience" data-animate>
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content card">
+              <h3>Job Title — Company</h3>
+              <p class="muted">Jan 2023 — Present • City, Country</p>
+              <ul>
+                <li>Led development of high-impact features improving conversion and retention.</li>
+                <li>Built accessible, responsive UI systems with robust component libraries.</li>
+                <li>Collaborated cross‑functionally to deliver quality software on time.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content card">
+              <h3>Intern — Organization</h3>
+              <p class="muted">Jun 2022 — Dec 2022 • Remote</p>
+              <ul>
+                <li>Implemented features and fixed bugs across frontend and backend.</li>
+                <li>Wrote automated tests and improved CI reliability.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects" data-animate>
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <article class="project card">
+            <div class="project-media shimmer"></div>
+            <div class="project-body">
+              <h3>Project One</h3>
+              <p>A concise description of your project and its impact.</p>
+              <div class="chip-row">
+                <span class="chip">TypeScript</span>
+                <span class="chip">React</span>
+                <span class="chip">Node</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project card">
+            <div class="project-media shimmer"></div>
+            <div class="project-body">
+              <h3>Project Two</h3>
+              <p>Another impactful project with a brief explanation.</p>
+              <div class="chip-row">
+                <span class="chip">Python</span>
+                <span class="chip">FastAPI</span>
+                <span class="chip">Docker</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project card">
+            <div class="project-media shimmer"></div>
+            <div class="project-body">
+              <h3>Project Three</h3>
+              <p>Describe what makes this project special.</p>
+              <div class="chip-row">
+                <span class="chip">Go</span>
+                <span class="chip">PostgreSQL</span>
+                <span class="chip">Kubernetes</span>
+              </div>
+              <div class="project-actions">
+                <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills" data-animate>
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill card"><h4>Frontend</h4><p>HTML, CSS, JavaScript, TypeScript, React, Next.js</p></div>
+          <div class="skill card"><h4>Backend</h4><p>Node.js, Express, FastAPI, REST, GraphQL</p></div>
+          <div class="skill card"><h4>Databases</h4><p>PostgreSQL, MySQL, MongoDB, Redis</p></div>
+          <div class="skill card"><h4>DevOps</h4><p>Docker, CI/CD, Kubernetes, Cloud</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact" data-animate>
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="card large contact-card">
+          <p class="lede">Want to collaborate or have an opportunity? I’d love to hear from you.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="mailto:you@example.com?subject=Opportunity%20for%20Your%20Name">Email Me</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/yourusername" target="_blank" rel="noopener">Message on LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="to-top" class="to-top" aria-label="Back to top">▲</button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
